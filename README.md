@@ -1,8 +1,8 @@
-<h1 align="center">Hi, I'm Durgesh 👋</h1>
+<h1>Hi, I'm Durgesh 👋</h1>
 
-<h3 align="center">Backend Engineer | AI Enthusiast | Product & Strategy</h3>
+<h3>Backend Engineer | AI/ML Enthusiast | Product & Strategy</h3>
 
-<p align="center">
+<p>
 Focused on building scalable backend systems, integrating AI capabilities, and designing reliable Cloud architectures.  
 Passionate about impactful products and actively contributing to developer communities.
 </p>
@@ -60,15 +60,6 @@ Scalable API usage billing & quota enforcement system.
 - Google Developer Groups **On Campus Organizer (2024)**
 - GDG **Cloud Mumbai Team Member**
 - **Ranked 3rd in India** — Google Gen AI Study Jams (2024)
-
----
-
-### 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Durgeshkeshri&show_icons=true&theme=tokyonight" height="165" />
-  <img src="https://streak-stats.demolab.com?user=Durgeshkeshri&theme=tokyonight" height="165" />
-</p>
 
 ---
 
